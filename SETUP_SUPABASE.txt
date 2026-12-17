@@ -23,7 +23,7 @@ WAJIB agar sinkron lintas perangkat:
 3. Project Settings > API: salin Project URL dan anon/public key ke config.js.
 4. Authentication > Users: buat akun admin.
 5. Setelah membuat user admin, jalankan di SQL Editor (ganti email): update auth.users set raw_app_meta_data = coalesce(raw_app_meta_data, '{}'::jsonb) || '{"role":"admin"}'::jsonb where email = 'EMAIL_ADMIN_KAMU'; Jangan taruh service_role key di frontend.
-6. Deploy seluruh folder ke Netlify, termasuk config.js dan assets.
+6. Untuk GitHub Pages, pastikan source Pages memakai branch `main` dan folder root. File `index.html`, `config.js`, dan folder `assets/` harus berada di root repository. Alternatifnya, deploy seluruh folder ke Netlify.
 7. Login admin dengan email/password yang dibuat pada langkah 4.
 8. Di panel admin > Sosial media, tambahkan label WhatsApp dan URL https://wa.me/628xxxxxxxxxx.
 
